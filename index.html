@@ -23,8 +23,10 @@ paginate: true
       <header>
 
         {% if site.logo %}
-          <a href="{{ site.url }}"><img src="{{ site.logo | relative_url }}" alt="Ugly Green Logo" /></a>
+          <img src="{{ site.logo | relative_url }}" alt="Ugly Green Logo" />
         {% endif %}
+
+        <p><a href="{{ site.url }}">{{ site.description }}</a></p>
 
       </header>
       <section>
