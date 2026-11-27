@@ -17,15 +17,14 @@
     <div class="wrapper">
       <header>
 
-        {% if site.logo %}
-          <a href="https://blog.4n6ir.com"><img src="{{site.logo | relative_url}}" alt="Ugly Green Logo" /></a>
-        {% endif %}
-
         <h2>{{ site.title | default: site.github.repository_name }}</h2>
 
-        <p class="view"><a href="https://github.com/4n6ir">GitHub Organization</a></p>
-        <p class="view"><a href="https://osint.4n6ir.com">OSINT Monitoring</a></p>
-        
+        {% if site.logo %}
+          <a href="{{ site.url }}"><img src="{{ site.logo | relative_url }}" alt="Ugly Green Logo" /></a>
+        {% endif %}
+
+        <p>{{ site.description }}</p>
+
       </header>
       <section>
 
@@ -34,7 +33,7 @@
       </section>
       <footer>
 
-        <p>&copy; 2026 4n6ir.com</p>
+        <p>&copy; 2026 blog.4n6ir.com</p>
 
       </footer>
     </div>

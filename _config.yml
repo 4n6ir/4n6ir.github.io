@@ -1,5 +1,5 @@
-title: 4n6ir.com
-description: Forensic Incident Response
+title: Forensic Incident Response
+description: blog.4n6ir.com
 logo: /images/uglygreen.png
 theme: jekyll-theme-minimal
 plugins:
@@ -7,4 +7,4 @@ plugins:
   - jekyll-paginate
 paginate: 8
 paginate_path: ./page:num/
-url: https://4n6ir.com
+url: https://blog.4n6ir.com
