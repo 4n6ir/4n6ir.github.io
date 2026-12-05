@@ -1,5 +1,4 @@
 ---
-layout: home
 paginate: true
 ---
 
@@ -23,7 +22,7 @@ paginate: true
       <header>
 
         {% if site.logo %}
-          <img src="{{ site.logo | relative_url }}" alt="Ugly Green Logo" />
+          <a href="{{ '/' | relative_url }}"><img src="{{ site.logo | relative_url }}" alt="Ugly Green Logo" /></a>
         {% endif %}
 
       </header>
